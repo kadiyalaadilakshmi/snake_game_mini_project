@@ -1,0 +1,82 @@
+body {
+  background: #222;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #eee;
+}
+
+canvas {
+  background: #111;
+  border: 3px solid #4caf50;
+  border-radius: 10px;
+  display: block;
+  margin: 10px 0;
+}
+
+h1 {
+  margin-bottom: 10px;
+  color: #4caf50;
+}
+
+p {
+  margin: 5px 0 15px 0;
+  font-size: 14px;
+  color: #888;
+  text-align: center;
+}
+
+#controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+#controls button {
+  width: 60px;
+  height: 60px;
+  font-size: 24px;
+  background: #4caf50;
+  color: #111;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#controls button:hover {
+  background: #388e3c;
+}
+
+#gameOverScreen {
+  position: absolute;
+  background: rgba(0,0,0,0.85);
+  color: #4caf50;
+  font-size: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  top: 0; left: 0; right: 0; bottom: 0;
+  visibility: hidden;
+  z-index: 10;
+}
+
+#gameOverScreen button {
+  margin-top: 20px;
+  padding: 15px 25px;
+  font-size: 22px;
+  background: #4caf50;
+  color: #111;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#gameOverScreen button:hover {
+  background: #388e3c;
+}
